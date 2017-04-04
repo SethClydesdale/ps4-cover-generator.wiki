@@ -4,7 +4,8 @@
 - *Coming soon...*
 
 **Requesting Images**
-- *Coming soon...*
+- [How to Request Images](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Requesting-Images)
+- [Open Request](https://github.com/SethClydesdale/ps4-cover-generator/issues/new)
 
 **Contributing**
 - *Coming soon...*
