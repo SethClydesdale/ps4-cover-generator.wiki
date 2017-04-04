@@ -1,3 +1,5 @@
+[<< Home](https://github.com/SethClydesdale/ps4-cover-generator/wiki)
+
 If you're not seeing any images that currently appeal to you in the PS4 Cover Generator, then you've come to the right place! This page will walk you through the process of requesting new images and/or categories for the PS4 Cover Generator. Follow the steps below to get started on your journey. :wink:
 
 - So you can communicate with us, login [here](https://github.com/login) if you have a Github account. If you don't have a Github account you can create one [here](https://github.com/join?source=login).
