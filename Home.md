@@ -5,4 +5,5 @@ Welcome to the PS4 Cover Generator Wiki! Here you'll be able to find helpful inf
 - [PS4 Cover Generator](https://sethclydesdale.github.io/ps4-cover-generator/)
 - How to Use PS4 Cover Generator (*Coming Soon...*)
 - [Requesting Images](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Requesting-Images)
+- Submitting a Suggestion (*Coming Soon...*)
 - Contributing (*Coming Soon...*)
