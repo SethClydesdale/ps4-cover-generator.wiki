@@ -9,4 +9,4 @@
 - [Open Request](https://github.com/SethClydesdale/ps4-cover-generator/issues/new)
 
 **Contributing**
-- *Coming soon...*
+- [Submitting Feedback](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Submitting-Suggestions-and-Feedback)
