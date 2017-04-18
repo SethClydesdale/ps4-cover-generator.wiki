@@ -1,3 +1,5 @@
+[<< Home](https://github.com/SethClydesdale/ps4-cover-generator/wiki)
+
 ## Suggestions and Feedback
 We want to hear from you! If you have any suggestions or just want to leave some general feedback, you can do that by [**clicking here**](https://github.com/SethClydesdale/ps4-cover-generator/issues/new). Any and all feedback is appreciated, and will help us to improve this project, so don't be afraid to speak your mind!
 
