@@ -1,3 +1,5 @@
+[<< Home](https://github.com/SethClydesdale/ps4-cover-generator/wiki)
+
 ## Contact the Creator
 Do you need to contact us? No problem, you can contact the creator of PS4 Cover Generator via the options in the table below.
 
