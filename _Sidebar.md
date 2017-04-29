@@ -12,5 +12,5 @@
 - [Submitting Feedback](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Submitting-Suggestions-and-Feedback)
 
 **Other**
-- Contact Information
+- [Community and Contact Info](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Community-and-Contact-Information)
 - [Website](https://sethclydesdale.github.io/ps4-cover-generator/)
