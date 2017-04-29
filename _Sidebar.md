@@ -10,3 +10,6 @@
 
 **Contributing**
 - [Submitting Feedback](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Submitting-Suggestions-and-Feedback)
+
+**Other**
+- Contact Information
