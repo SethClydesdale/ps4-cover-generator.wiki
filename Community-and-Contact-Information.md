@@ -8,7 +8,6 @@ Do you need to contact us? No problem, you can contact the creator of PS4 Cover 
 | [Github](https://github.com/SethClydesdale/ps4-cover-generator/issues) |
 | [Twitter](https://twitter.com/sethc1995) |
 | [PSN](https://my.playstation.com/Seth9977) |
-| Gmail @ SethC1995 |
 
 ## Join our Community
 Do you want to get in contact with our community to discuss PS4 Cover Generator, ask for help, or get the latest updates? Great news! You can join our community on PlayStation Network by searching for **"PS4 Cover Generator"** in the communities.
