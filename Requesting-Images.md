@@ -10,3 +10,9 @@ If you're not seeing any images that currently appeal to you in the PS4 Cover Ge
   - **Extra Comments :** Got anything extra to add? Just wanna say thanks? Need someone to talk to? Do it here!
 
 Once you're done filling out your request, click the "Submit new issue" button to post it! At this point, all you have to do is sit back and wait for one of our team members to come online, and tend to your request. Popcorn and a movie is advised. 🍿 
+
+### Requesting Images on our Forum or PSN Community
+If you don't want to use Github, you can also request images on our forum or in our PSN community. Use the links below depending on your preference.
+
+- [Forum](http://ps4covergenerator.forumotion.com/t9-do-you-want-more-images#12)
+- [PSN Community](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Community-and-Contact-Information#join-our-community)
