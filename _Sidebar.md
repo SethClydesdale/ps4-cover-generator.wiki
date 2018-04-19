@@ -2,7 +2,7 @@
 
 **How to Use PS4 Cover Generator**
 - [Tutorials](https://github.com/SethClydesdale/ps4-cover-generator/wiki/How-to-Use-PS4-Cover-Generator)
-- [Hands-on Tutorial](https://sethclydesdale.github.io/ps4-cover-generator/#tutorial)
+- [Interactive Tutorial](https://sethclydesdale.github.io/ps4-cover-generator/#tutorial)
 
 **Requesting Images**
 - [How to Request Images](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Requesting-Images)
