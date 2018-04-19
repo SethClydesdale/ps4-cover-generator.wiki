@@ -35,7 +35,7 @@ Once you're on the page, please set the options to the following:
 
 - Dimensions: 300x200
 - Background Color: r:0, g:199, b:204; hue:137, sat:240, lum:96
-- Quality: Maximum
+- Quality: 80
 
 Once the options are set, just drag and drop your images in and it'll create the thumbnails.
 
