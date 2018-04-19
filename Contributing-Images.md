@@ -1,3 +1,5 @@
+[<< Home](https://github.com/SethClydesdale/ps4-cover-generator/wiki)
+
 ## Getting Started
 To contribute images you'll have to fork the repository or clone the repo to your computer. Once you do that, you can access the [images folder](https://github.com/SethClydesdale/ps4-cover-generator/tree/master/resources/images) under resources. To add a new section simply create a new folder with a name in [kebab-case](https://en.wikipedia.org/wiki/Letter_case#Special_case_styles). (see examples below)
 
