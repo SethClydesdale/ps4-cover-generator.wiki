@@ -1,12 +1,62 @@
 [<< Home](https://github.com/SethClydesdale/ps4-cover-generator/wiki)
 
-Welcome to the help page for PS4 Cover Generator! Here you'll find helpful information and tutorials for using PS4 Cover Generator.
+Welcome to the help page for PS4 Cover Generator! Here you'll find helpful information and tutorials for using PS4 Cover Generator. Click a link in the list below to jump to the desired section.
 
-Currently we offer a hands-on tutorial for learning how to use PS4 Cover Generator and provide tips and tricks for the PS4 Web Browser. You can try out the hands-on tutorial by clicking the link below. 
+- [Interactive Tutorial](#interactive-tutorial)
+- [Video Demonstration](#video-demonstration)
+- [How to Use Images Not on PS4 Cover Generator](#how-to-use-images-not-on--ps4-cover-generator)
 
-- Link: https://sethclydesdale.github.io/ps4-cover-generator/#tutorial
 
-If you want to check out the tips and tricks for the PS4 Web Browser, please see the next section.
+## Interactive Tutorial
+We offer an interactive tutorial which teaches you how to use PS4 Cover Generator step-by-step. If you're new and/or don't have much experience with photo editing software, we highly recommend that you go through the tutorial by [clicking here](https://sethclydesdale.github.io/ps4-cover-generator/#tutorial)!
 
-## Tips and Tricks for the PS4 Web Browser
-*Coming soon...*
+
+## Video Demonstration
+If you're looking for a quick demonstration to see how PS4 Cover Generator works, feel free to check out [this video](https://www.youtube.com/watch?v=852T03vSygs). It shows you how to create a quick and simple banner for your profile.
+
+
+## How to Use Images Not on PS4 Cover Generator
+PS4 Cover Generator mainly hosts optimized images for ease-of-use on PS4; however, you can also use images that are hosted on other websites, IF they allow hot-linking. We personally recommend [imgur.com](https://imgur.com), but you can use any image hosting website, really. We'll walk you through the steps of finding and using images from imgur.
+
+- [Step 1: Searching](#step-1-searching)
+- [Step 2: Getting the Direct Image Link](#step-2-getting-the-direct-image-link)
+- [Step 3: Copying the Image Link](#step-3-copying-the-image-link)
+- [Step 4: Using the Image on PS4 Cover Generator](#step-4-using-the-image-on-ps4-cover-generator)
+
+### Step 1: Searching
+First things first, go to your favorite search engine, such as [google.com](https://google.com) or just press up on the d-pad and make your way to the search bar. Now, type `site:imgur.com KEYWORDS` and replace `KEYWORDS` with what you want to find, such as Persona, Uncharted, and so on.. It doesn't need to be one word; it can be multiple words.
+
+In the example, I'm searching for Persona related images, so I typed `site:imgur.com persona` and pressed enter (R2) to perform my search. I suggest clicking the **images tab** so you can see the image results for your search. Once you find an image you like, click on it to go to the album on imgur.
+
+[![](https://i62.servimg.com/u/f62/18/21/41/30/20180413.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180413.jpg)
+
+### Step 2: Getting the Direct Image Link
+Once you're in the imgur album, find the image you want to use. When you've found the image, hover your cursor over it and hold X to open the image in a new tab.
+
+[![](https://i62.servimg.com/u/f62/18/21/41/30/20180412.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180412.jpg)
+
+### Step 3: Copying the Image Link
+In the new tab, press up on the d-pad and hit X on the URL bar to open the keyboard. Go to the three dots "•••" and click them to open the context menu. From this menu, choose "Select" or "Select All" to select the entire URL.
+
+[![](https://i62.servimg.com/u/f62/18/21/41/30/20180415.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180415.jpg)
+
+Once you've selected the entire URL (press X if necessary), choose "Copy" from the context menu to copy the image URL.
+
+[![](https://i62.servimg.com/u/f62/18/21/41/30/20180416.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180416.jpg)
+
+### Step 4: Using the Image on PS4 Cover Generator
+Now that you've got your image link, go back to PS4 Cover Generator and add a new image. When the image selector pops up, just hit the "Close" button in the top right corner to close it. Once you've closed the image selector, go to the input area in the selected layer settings (the big thing next to the magnifying glass) and press X to open the keyboard.
+
+From the keyboard, click the three dots again "•••" and choose "Paste" from the context menu to paste your image link.
+
+[![](https://i62.servimg.com/u/f62/18/21/41/30/20180417.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180417.jpg)
+
+...and voila! You can now use the image you copied before!
+
+[![](https://i62.servimg.com/u/f62/18/21/41/30/20180411.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180411.jpg)
+
+Since these images may not be optimized for PS4 Cover Generator you'll just have to adjust the scale or height and width so it fits, and then you'll be ready to go!
+
+[![](https://i62.servimg.com/u/f62/18/21/41/30/20180414.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180414.jpg)
+
+Now get up, get out there, and make some banners!
