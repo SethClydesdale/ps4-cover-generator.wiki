@@ -2,10 +2,14 @@
 
 Welcome to the help page for PS4 Cover Generator! Here you'll find helpful information and tutorials for using PS4 Cover Generator. Click a link in the list below to jump to the desired section.
 
+**General Guides**
 - [Interactive Tutorial](#interactive-tutorial)
 - [Video Demonstration](#video-demonstration)
-- [Where is the Change Log?](#where-is-the-change-log)
 - [How to Use Images Not on PS4 Cover Generator](#how-to-use-images-not-on-ps4-cover-generator)
+
+**FAQ**
+- [Where is the Change Log?](#where-is-the-change-log)
+- [Where is my Cover Image Saved?](#where-is-my-cover-image-saved)
 
 
 ## Interactive Tutorial
@@ -14,10 +18,6 @@ We offer an interactive tutorial which teaches you how to use PS4 Cover Generato
 
 ## Video Demonstration
 If you're looking for a quick demonstration to see how PS4 Cover Generator works, feel free to check out [this video](https://www.youtube.com/watch?v=852T03vSygs). It shows you how to create a quick and simple banner for your profile.
-
-
-## Where is the Change Log?
-Updates to PS4 Cover Generator are posted [on the forum](http://ps4covergenerator.forumotion.com/t8-ps4-cover-generator-updates) and our [PSN Community](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Community-and-Contact-Information#join-our-community). The forum will contain more detailed information since there are no limitations.
 
 
 ## How to Use Images Not on PS4 Cover Generator
@@ -65,3 +65,11 @@ Since these images may not be optimized for PS4 Cover Generator you'll just have
 [![](https://i62.servimg.com/u/f62/18/21/41/30/20180414.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180414.jpg)
 
 Now get up, get out there, and make some banners!
+
+
+## Where is the Change Log?
+Updates to PS4 Cover Generator are posted [on the forum](http://ps4covergenerator.forumotion.com/t8-ps4-cover-generator-updates) and our [PSN Community](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Community-and-Contact-Information#join-our-community). The forum will contain more detailed information since there are no limitations.
+
+
+## Where is my Cover Image Saved?
+You may have noticed the save button in the toolbox that saves your cover image every 15 seconds or when you click it. The question is: where is your cover image saved? Your cover image is saved to **localStorage**, basically it's saved to your browser cache. If you clear your cache, you'll lose the progress you've made on your cover image. So if you ever clear your browser cache, make sure that you're finished working on your current cover image!
