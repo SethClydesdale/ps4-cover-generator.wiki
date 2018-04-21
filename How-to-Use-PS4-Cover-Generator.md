@@ -2,7 +2,7 @@
 
 Welcome to the help page for PS4 Cover Generator! Here you'll find helpful information and tutorials for using PS4 Cover Generator. Click a link in the list below to jump to the desired section.
 
-**General Guides**
+**Tutorials**
 - [Interactive Tutorial](#interactive-tutorial)
 - [Video Demonstration](#video-demonstration)
 - [How to Use Images Not on PS4 Cover Generator](#how-to-use-images-not-on-ps4-cover-generator)
