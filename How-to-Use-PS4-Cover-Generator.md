@@ -6,11 +6,10 @@ Welcome to the help page for PS4 Cover Generator! Here you'll find helpful infor
 - [Interactive Tutorial](#interactive-tutorial)
 - [Video Demonstration](#video-demonstration)
 - [How to Use Images Not on PS4 Cover Generator](#how-to-use-images-not-on-ps4-cover-generator)
-
-**FAQ**
-- [How do I Add a Cover Image to my Profile?](#how-do-i-add-a-cover-image-to-my-profile)
-- [Where is the Change Log?](#where-is-the-change-log)
-- [Where is my Cover Image Saved?](#where-is-my-cover-image-saved)
+- **FAQ**
+  - [How do I Add a Cover Image to my Profile?](#how-do-i-add-a-cover-image-to-my-profile)
+  - [Where is my Cover Image Saved?](#where-is-my-cover-image-saved)
+  - [Where is the Change Log?](#where-is-the-change-log)
 
 
 ## Interactive Tutorial
@@ -94,9 +93,9 @@ Last but not least, select the color of your profile and you're done !
 [![](https://i62.servimg.com/u/f62/19/68/33/12/20180416.jpg)](https://i62.servimg.com/u/f62/19/68/33/12/20180416.jpg)
 
 
-## Where is the Change Log?
-Updates to PS4 Cover Generator are posted [on the forum](http://ps4covergenerator.forumotion.com/t8-ps4-cover-generator-updates) and our [PSN Community](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Community-and-Contact-Information#join-our-community). The forum will contain more detailed information since there are no limitations.
-
-
 ## Where is my Cover Image Saved?
 You may have noticed the save button in the toolbox that saves your cover image every 15 seconds or when you click it. The question is: where is your cover image saved? Your cover image is saved to **localStorage**, basically it's saved to your browser cache. If you clear your cache, you'll lose the progress you've made on your cover image. So if you ever clear your browser cache, make sure that you're finished working on your current cover image!
+
+
+## Where is the Change Log?
+Updates to PS4 Cover Generator are posted [on the forum](http://ps4covergenerator.forumotion.com/t8-ps4-cover-generator-updates) and our [PSN Community](https://github.com/SethClydesdale/ps4-cover-generator/wiki/Community-and-Contact-Information#join-our-community). The forum will contain more detailed information since there are no limitations.
