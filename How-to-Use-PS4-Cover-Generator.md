@@ -8,6 +8,7 @@ Welcome to the help page for PS4 Cover Generator! Here you'll find helpful infor
 - [How to Use Images Not on PS4 Cover Generator](#how-to-use-images-not-on-ps4-cover-generator)
 
 **FAQ**
+- [How do I Add a Cover Image to my Profile?](#how-do-i-add-a-cover-image-to-my-profile)
 - [Where is the Change Log?](#where-is-the-change-log)
 - [Where is my Cover Image Saved?](#where-is-my-cover-image-saved)
 
@@ -65,6 +66,32 @@ Since these images may not be optimized for PS4 Cover Generator you'll just have
 [![](https://i62.servimg.com/u/f62/18/21/41/30/20180414.jpg)](https://i62.servimg.com/u/f62/18/21/41/30/20180414.jpg)
 
 Now get up, get out there, and make some banners!
+
+
+## How do I Add a Cover Image to my Profile?
+To change or add a cover image to your profile, go to your profile on your PS4, click the dots "•••", and select "Change Cover Image."
+
+[![](https://i62.servimg.com/u/f62/19/68/33/12/20180411.jpg)](https://i62.servimg.com/u/f62/19/68/33/12/20180411.jpg)
+
+If you already have a cover image, just select "Change Cover Image" to change your current cover image.
+
+[![](https://i62.servimg.com/u/f62/19/68/33/12/20180412.jpg)](https://i62.servimg.com/u/f62/19/68/33/12/20180412.jpg)
+
+This will take you to select a screenshot. If your screen shot was taken on PS4 Cover Generator it'll be in the "Other" folder, if it was a screen shot from a game it'll be in that game's respective folder. Select whichever folder your screen shot is in.
+
+[![](https://i62.servimg.com/u/f62/19/68/33/12/20180413.jpg)](https://i62.servimg.com/u/f62/19/68/33/12/20180413.jpg)
+
+Once you're in the folder, just select whatever image you want to set as your profile banner.
+
+[![](https://i62.servimg.com/u/f62/19/68/33/12/20180414.jpg)](https://i62.servimg.com/u/f62/19/68/33/12/20180414.jpg)
+
+Once you've selected your image, you'll have to adjust it to fit your profile.
+
+[![](https://i62.servimg.com/u/f62/19/68/33/12/20180415.jpg)](https://i62.servimg.com/u/f62/19/68/33/12/20180415.jpg)
+
+Last but not least, select the color of your profile and you're done !
+
+[![](https://i62.servimg.com/u/f62/19/68/33/12/20180416.jpg)](https://i62.servimg.com/u/f62/19/68/33/12/20180416.jpg)
 
 
 ## Where is the Change Log?
